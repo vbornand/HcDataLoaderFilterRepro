@@ -1,5 +1,7 @@
 # HotChocolate 16 — batch-page DataLoader branches collide for distinct `eq` filters
 
+> **Upstream issue:** [ChilliCream/graphql-platform#10060](https://github.com/ChilliCream/graphql-platform/issues/10060)
+
 Minimal reproduction of a bug where a **paged + filtered** child field backed by a
 batch-page DataLoader (`ToBatchPageAsync`, branched via `.With(pagingArguments, query)`)
 returns the **same** result for two aliases that use different `eq` filter values.
